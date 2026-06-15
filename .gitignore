@@ -1,0 +1,11 @@
+# Entorno de desarrollo (VS Code)
+.vscode/
+
+# Historial y archivos temporales del sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Si en el futuro usas Node.js (opcional pero recomendado tenerlo)
+node_modules/
+.env

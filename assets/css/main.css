@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+:root {
+  --success-green: #28a745;
+  --text-gray: #707070;
+  --text-dark: #212529;
+  --body-font: "Roboto", sans-serif;
+}
+
+body {
+  font-family: var(--body-font);
+  color: var(--text-dark);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 75px; /* Offset for fixed navbar */
+}
+
+/* Custom Success background matching brand */
+.bg-custom-green {
+  background-color: var(--success-green) !important;
+}
+
+.text-custom-success {
+  color: var(--success-green) !important;
+}
+
+/* Custom Text and Icons styling */
+.card-body p,
+.iconSpan,
+.card-body i,
+.text-secondary-emphasis {
+  color: var(--text-gray) !important;
+}
+
+.iconSpan {
+  font-size: 0.81rem;
+}
+
+.fa-location-dot {
+  font-size: 0.75rem;
+}
+
+/* Cards layout uniform heights and hover effects */
+.card {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.01);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-title {
+  height: 5rem; 
+  overflow: hidden;
+  font-weight: 300 !important;
+  color: var(--text-dark) !important;
+  line-height: 1.4;
+}
+
+.card-location {
+  height: 4rem; 
+  overflow: hidden;
+}
+
+.precio {
+  height: 3rem; 
+  overflow: hidden;
+}
+
+/* Custom Form Button style */
+.btn-gray {
+  background-color: #ffffff !important;
+  border: 1px solid #dddddd !important;
+  color: var(--text-dark) !important;
+  width: 8rem;
+  transition: all 0.3s ease;
+}
+
+.btn-gray:hover {
+  background-color: #e2e6ea !important;
+  border-color: #dae0e5 !important;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Footer adjust */
+footer img {
+  filter: grayscale(100%);
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+footer img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+}
